@@ -1,5 +1,7 @@
+<p align="center"><img src="brand/banner.svg" alt="Daedalus Lite" width="100%"></p>
+
 <p align="center">
-  <img src="packaging/icons/daedalus-64.png" alt="" width="40" align="middle">&nbsp;
+  <img src="brand/icon-64.png" alt="" width="40" align="middle">&nbsp;
   <b>Daedalus Lite</b>: a light, fast editor for every language.
 </p>
 
